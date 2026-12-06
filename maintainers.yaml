@@ -9,8 +9,6 @@ maintainers:
       - name: "maintainers"
         members:
           - cwen0
-          - YangKeao
-          - dcalvin
           - STRRL
           - g1eny0ung
       # Unmanaged teams: teams with "managed: false" are tracked in this
