@@ -11,6 +11,9 @@ maintainers:
           - cwen0
           - STRRL
           - g1eny0ung
+      - name: "committers"
+        managed: false
+        members:
           - Andrewmatilde
       - name: "emeritus"
         managed: false
